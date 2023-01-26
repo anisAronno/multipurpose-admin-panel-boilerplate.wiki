@@ -1,11 +1,5 @@
-Welcome To The Multipurpose Admin Panel Boilerplate!
+## Welcome To The Multipurpose Admin Panel Boilerplate!
 
-
-## Modern monolithic pwa Admin Panel boilerplate with ssr
-
-Application with laravel, vue js, vite, inertia js, tailwind css, typescript
-
-# Getting started
 
 ## Installation
 
