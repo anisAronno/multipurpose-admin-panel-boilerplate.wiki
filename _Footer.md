@@ -10,6 +10,7 @@ To install the project, use the following Composer command:
 
 ```shell
 composer create-project anisaronno/multipurpose-admin-panel-boilerplate admin-panel
+```
 Navigate to the repository folder:
 
 shell
