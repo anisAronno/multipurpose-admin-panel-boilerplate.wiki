@@ -62,9 +62,5 @@ Start the local development server
 
     php artisan serve
 
-You can now access the server at http://localhost:8000
-
-## License
-
-The application is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+You can now access the server at http://localhost:8000 
 
