@@ -69,7 +69,7 @@ php artisan serve
 You can access the server at http://localhost:8000/.
 
 Contribution Guide
-Please follow the [Contribution Guide](https://chat.openai.com/link-to-contribution-guide) to contribute to this project.
+Please follow the [Contribution Guide](https://github.com/anisAronno/multipurpose-admin-panel-boilerplate/blob/develop/CONTRIBUTING.md) to contribute to this project.
 
 License
 This application is open-source software licensed under the MIT license.
